@@ -107,17 +107,24 @@ Each problem folder contains:
 ## Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/Olamilekan-23-ML/my-leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/Olamilekan-23-ML/my-leetcode-solutions/tree/master/0110-balanced-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/Olamilekan-23-ML/my-leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/Olamilekan-23-ML/my-leetcode-solutions/tree/master/0110-balanced-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/Olamilekan-23-ML/my-leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/Olamilekan-23-ML/my-leetcode-solutions/tree/master/0110-balanced-binary-tree) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Olamilekan-23-ML/my-leetcode-solutions/tree/master/0022-generate-parentheses) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/Olamilekan-23-ML/my-leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 <!---LeetCode Topics End-->
