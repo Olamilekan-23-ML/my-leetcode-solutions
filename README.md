@@ -70,6 +70,7 @@ Each problem folder contains:
 | [0046-permutations](https://github.com/Olamilekan-23-ML/my-leetcode-solutions/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/Olamilekan-23-ML/my-leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0078-subsets](https://github.com/Olamilekan-23-ML/my-leetcode-solutions/tree/master/0078-subsets) |
+| [0134-gas-station](https://github.com/Olamilekan-23-ML/my-leetcode-solutions/tree/master/0134-gas-station) |
 | [0287-find-the-duplicate-number](https://github.com/Olamilekan-23-ML/my-leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/Olamilekan-23-ML/my-leetcode-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [1046-last-stone-weight](https://github.com/Olamilekan-23-ML/my-leetcode-solutions/tree/master/1046-last-stone-weight) |
@@ -127,4 +128,8 @@ Each problem folder contains:
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Olamilekan-23-ML/my-leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
+## Greedy
+|  |
+| ------- |
+| [0134-gas-station](https://github.com/Olamilekan-23-ML/my-leetcode-solutions/tree/master/0134-gas-station) |
 <!---LeetCode Topics End-->
